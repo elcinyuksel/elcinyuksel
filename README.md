@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi there, I'm Elçin Yüksel! 👋
 
-<!--
-**elcinyuksel/elcinyuksel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a passionate **Mathematics student** and an aspiring **Data Analyst** based in Türkiye. I love turning complex formulas, statistical theories, and raw numbers into meaningful business insights.
 
-Here are some ideas to get you started:
+### 🚀 What I'm Up To
+- 🎓 3rd-year Mathematics student focusing on analytical problem-solving.
+- 📊 Actively learning **SQL**.
+- 🐍 Next step: Deep diving into **Python for Data Science** and building interactive projects.
+- 💼 Preparing my portfolio to secure a valuable summer internship.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack & Tools
+- **Languages & Querying:** SQL (PostgreSQL / MySQL)
+- **Math & Logic:** Linear Algebra, Calculus, Statistics, Mathematica
+- **On the Way:** Python (Pandas, NumPy), Excel, Power BI
+
+### 📫 Connect with Me
+- LinkedIn:
+- Email: elciinyuksell@gmail.com
